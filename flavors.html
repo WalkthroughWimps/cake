@@ -1,1 +1,17 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Flavors</title><link rel="stylesheet" href="pages.css"></head><body data-page="flavors"><main class="page-shell"><div class="page-frosting one"></div><div class="page-frosting two"></div><section class="page-content"><h1>Flavors</h1><p>Vanilla bean · chocolate sea salt · lemon elderflower · strawberry milk. The starting place for a cake that feels like yours.</p></section><a class="page-logo" href="index.html">Bougie<br>Cakes</a></main><script src="navigation.js"></script></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eedbcc"><title>Flavors · Bougie Cakes</title><link rel="stylesheet" href="pages.css"><link rel="stylesheet" href="cake-scene.css"><link rel="stylesheet" href="option-huddle.css"><link rel="stylesheet" href="flavor-explorer.css"></head>
+<body data-page="flavors">
+<main class="flavor-explorer-shell" data-view="cakes">
+<header class="flavor-header"><a href="index.html" data-site-content="businessName">Bougie Cakes</a><span id="flavor-step">01 / 04</span></header>
+<h1 id="flavor-category-title">Cake</h1>
+<div class="flavor-stage"><button type="button" class="flavor-arrow" data-step="-1" aria-label="Previous choices">‹</button>
+<section id="flavor-panel" role="tabpanel" aria-labelledby="flavor-tab-cakes" tabindex="0"><div id="flavor-grid" class="flavor-grid" aria-label="Available choices"></div></section>
+<button type="button" class="flavor-arrow" data-step="1" aria-label="Next choices">›</button></div>
+<div class="flavor-tabs" role="tablist" aria-label="Explore menu categories">
+<button type="button" role="tab" id="flavor-tab-cakes" aria-controls="flavor-panel" aria-selected="true" data-group="cakes">Cake</button>
+<button type="button" role="tab" id="flavor-tab-icings" aria-controls="flavor-panel" aria-selected="false" data-group="icings" tabindex="-1">Icing</button>
+<button type="button" role="tab" id="flavor-tab-toppers" aria-controls="flavor-panel" aria-selected="false" data-group="toppers" tabindex="-1">Toppings</button>
+<button type="button" role="tab" id="flavor-tab-fillings" aria-controls="flavor-panel" aria-selected="false" data-group="fillings" tabindex="-1">Fillings</button></div>
+<footer class="flavor-footer"><p id="flavor-explorer-status" role="status" aria-live="polite">Loading choices…</p><p>Tap to save a favorite <span aria-hidden="true">♡</span><span id="flavor-page"></span></p></footer>
+</main>
+<script src="navigation.js"></script><script src="order-options.js"></script><script src="option-visuals.js"></script><script src="cake-scene.js"></script><script src="option-huddle.js"></script><script src="flavor-explorer.js"></script><script src="site-content.js" defer></script></body></html>

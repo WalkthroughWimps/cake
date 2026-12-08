@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Sample controls · Cake Labs</title>
+  <link rel="stylesheet" href="/cake/orders.css">
+  <link rel="stylesheet" href="/cake/labs-menu.css">
+  <link rel="stylesheet" href="/cake/labs-backgrounds.css">
+  <link rel="stylesheet" href="/cake/labs-admin.css">
+</head>
+<body data-mode="admin">
+  <main class="labs-admin-shell">
+    <p class="labs-eyebrow">Cake Labs · local sample</p>
+    <h1>Try the site controls</h1>
+    <p class="labs-lead">Use these controls to test the order menu and page backgrounds in this browser. This is a sample workspace with no studio account, live orders, or shared settings. Use fictional menu labels only; do not enter personal, health, or payment details.</p>
+    <div class="labs-actions">
+      <button type="button" id="labs-open-menu">Edit sample menu</button>
+      <button type="button" id="labs-open-backgrounds">Edit backgrounds</button>
+      <button type="button" id="labs-reset-demo">Reset demo</button>
+      <a href="/cake/">Back to sample site</a>
+    </div>
+    <section class="labs-note" aria-label="About sample allergy data">
+      <h2>Sample ingredient information</h2>
+      <p>The verified allergen labels in this demo are fictional test data. They illustrate filtering and are not recipe or food safety advice. A real studio must check each recipe and cross-contact risk before publishing its menu.</p>
+    </section>
+    <p id="labs-admin-status" role="status"></p>
+  </main>
+  <script src="/cake/order-options.js"></script>
+  <script src="/cake/appearance-settings.js"></script>
+  <script src="/cake/labs-menu-data.js"></script>
+  <script>var storedState = { colors:{ cakePreset:'redVelvet' } };</script>
+  <script src="/cake/labs-menu.js"></script>
+  <script src="/cake/labs-backgrounds.js"></script>
+  <script src="/cake/labs-admin.js"></script>
+</body>
+</html>

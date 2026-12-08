@@ -1,0 +1,52 @@
+.data/
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+dist-labs/
+dist-labs-hub*/
+.labs-build-*/
+outputs/labs-demo/hub-snapshot/
+.deployment-work/
+
+# Not needed to host the site: QA scripts and evidence, audit and design outputs.
+# These stay on disk for local use (npm test still runs them).
+qa/
+outputs/
+
+# Image drafts and source art that no page or script references.
+/assets/images/backgrounds/red-velvet-crumb-2048.png
+/assets/images/backgrounds/red-velvet-crumb-2048 - Copy.png
+/assets/images/backgrounds/red-velvet-crumb-wide.png
+/assets/images/backgrounds/red-velvet-crumb-balanced.png
+/assets/images/backgrounds/red-velvet-crumb.png
+/assets/images/backgrounds/red-velvet-crumb-medium.png
+/assets/images/backgrounds/red-velvet-layers.png
+/assets/images/backgrounds/lemon-cake-crumb-v1.png
+/assets/images/backgrounds/vanilla-cake-crumb-v1.png
+/assets/images/backgrounds/white-cake-crumb-v1.png
+/assets/images/backgrounds/sliced-strawberry-rosette-transparent.png
+/assets/images/backgrounds/sliced-strawberry-rosette-charcoal.png
+/assets/images/backgrounds/rosette-strawberry-black.png
+/assets/images/backgrounds/cake-detail-white-derived.png
+/assets/images/backgrounds/cake-detail-white-derived-v2.png
+/assets/images/backgrounds/cake-detail-white-derived-v3.png
+/assets/images/phase10-almond-cutface-v1.png
+/assets/images/materials/*-atlas-v1.png
+/assets/images/materials/*-atlas-v2.png
+/assets/images/materials/candy-coated-whole-red-v1.webp
+/assets/images/materials/candy-coated-whole-blue-v1.webp
+/assets/images/materials/candy-coated-whole-yellow-v1.webp
+/assets/images/explorer/chocolate-bar-whole.svg
+# Full-size PNG originals of textures and photos the site loads as WebP.
+/assets/images/backgrounds/*-cake-crumb-v1.png
+/assets/images/backgrounds/*-cake-crumb-v2.png
+/assets/images/backgrounds/white-cake-crumb-clean.png
+/assets/images/toppers/sliced-strawberry-v1.png
+/assets/images/toppers/sliced-rosette-v1.png
+/assets/images/explorer/buttercream-disk.png
+/assets/images/explorer/strawberry-whole.png
+/assets/images/explorer/caramel-peanut-bar-photo-v2.png
+/assets/images/explorer/candy-coated-photo-v2.png
+/assets/images/explorer/candy-coated-whole.svg

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Website information · Bougie Cakes</title>
+  <link rel="stylesheet" href="/orders.css">
+  <link rel="stylesheet" href="/admin/content.css">
+  <script defer src="/admin/content.js"></script>
+  <script defer src="/admin/guard.js"></script>
+</head>
+<body>
+  <header class="site-head admin-head">
+    <a class="brand" href="/admin">Bougie Cakes · Studio</a>
+    <div class="actions">
+      <a class="button secondary" href="/admin">← Orders</a>
+      <a class="button secondary" href="/admin/responses">Replies &amp; templates</a>
+      <button type="button" id="sign-out" class="secondary">Sign out</button>
+    </div>
+  </header>
+  <main class="wrap content-editor">
+    <p class="kicker">Your public website</p>
+    <h1>Website information.</h1>
+    <p>Update the words customers see on your home, about, custom cake, flavor, and gallery pages. Saved changes publish to every visitor.</p>
+    <p id="content-feedback" class="feedback" role="status" aria-live="polite">Loading website information…</p>
+    <form id="content-form" class="fields" hidden>
+      <section class="card fields" aria-labelledby="identity-heading">
+        <div><h2 id="identity-heading">Studio details</h2><p class="hint">Use the business name and contact details customers should see.</p></div>
+        <label>Business name<input name="businessName" maxlength="80" required autocomplete="organization" placeholder="Bougie Cakes"></label>
+        <label>Tagline<input name="tagline" maxlength="160" placeholder="Cakes made to celebrate"></label>
+        <label>Home page introduction<textarea name="intro" maxlength="600" rows="3" placeholder="A short welcome that explains what you make."></textarea></label>
+        <label>Location<input name="location" maxlength="160" placeholder="City or neighborhood"></label>
+        <div class="pair">
+          <label>Public email<input name="email" type="email" maxlength="254" autocomplete="email" placeholder="hello@yourbakery.com"></label>
+          <label>Public phone<input name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="A number customers may call or text"></label>
+        </div>
+      </section>
+      <section class="card fields" aria-labelledby="page-copy-heading">
+        <div><h2 id="page-copy-heading">Page headings &amp; introductions</h2><p class="hint">Keep descriptions clear and personal. Leave an introduction blank to hide it on that page.</p></div>
+        <label>About page heading<input name="aboutHeading" maxlength="100" required placeholder="About the studio"></label>
+        <label>About page introduction<textarea name="aboutText" maxlength="3000" rows="4" placeholder="Tell visitors who you are and what matters in your work."></textarea></label>
+        <label>Custom cakes heading<input name="customHeading" maxlength="100" required placeholder="Custom cakes"></label>
+        <label>Custom cakes introduction<textarea name="customText" maxlength="3000" rows="4" placeholder="Explain how customers can start planning a cake."></textarea></label>
+        <label>Flavors heading<input name="flavorsHeading" maxlength="100" required placeholder="Cake flavors"></label>
+        <label>Flavors introduction<textarea name="flavorsText" maxlength="1500" rows="3" placeholder="Describe how flavors work with the current menu below."></textarea></label>
+        <label>Gallery heading<input name="galleryHeading" maxlength="100" required placeholder="Gallery"></label>
+        <label>Gallery introduction<textarea name="galleryText" maxlength="1000" rows="3" placeholder="A short note to introduce the photos."></textarea></label>
+        <label>Order button label<input name="requestButtonLabel" maxlength="80" required placeholder="Start a cake request"></label>
+      </section>
+      <section class="card fields" aria-labelledby="planning-heading">
+        <div><h2 id="planning-heading">Planning information</h2><p class="hint">These details appear on the public pages when provided. Leave a field blank to hide that section.</p></div>
+        <label>Service area<textarea name="serviceArea" maxlength="1000" rows="3" placeholder="Where you serve or deliver."></textarea></label>
+        <label>Lead time<textarea name="leadTime" maxlength="1000" rows="3" placeholder="How far ahead customers should ask."></textarea></label>
+        <label>Pricing<textarea name="pricing" maxlength="1500" rows="3" placeholder="How pricing works or what affects a quote."></textarea></label>
+        <label>Sizes &amp; servings<textarea name="servings" maxlength="1500" rows="3" placeholder="Available sizes and serving guidance."></textarea></label>
+        <label>Pickup &amp; delivery<textarea name="pickupDelivery" maxlength="1500" rows="3" placeholder="Collection and delivery arrangements."></textarea></label>
+        <label>Allergy information<textarea name="allergyInfo" maxlength="1500" rows="3" placeholder="How customers should discuss allergies and cross-contact."></textarea></label>
+        <label>Studio hours<textarea name="hours" maxlength="1000" rows="3" placeholder="When customers can expect the studio to be available."></textarea></label>
+        <label>Response time<textarea name="responseTime" maxlength="1000" rows="3" placeholder="When customers can expect to hear back."></textarea></label>
+      </section>
+      <div class="content-actions">
+        <button type="submit" id="save-content">Save and publish</button>
+        <button type="button" id="reload-content" class="secondary" hidden>Load latest version</button>
+        <a class="button secondary" href="/" target="_blank" rel="noopener">Preview website</a>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "blueberries": {
+    "prompt": "Use case: product-mockup. Asset type: transparent photographic cake-topping sprite for a side-view cake builder. Subject: Three ripe blueberries resting naturally side by side, loose low horizontal cluster, dark dusty blue skin and visible bloom, each whole berry with small crown visible at a low angle. Composition: isolated ingredient only centered with generous transparent margin, very low side view, camera just 12 degrees above a horizontal surface, ingredients resting flat on that invisible surface with a level baseline. Soft diffuse studio light from upper left. Photorealistic macro food photography, crisp recognizable shapes at small size. Genuine transparent background, no plate, no cake, no table, no text, no labels, no watermark, no cast shadow outside ingredient silhouettes. Wide horizontal composition.",
+    "method": "built-in image_gen",
+    "file": "C:\\Users\\spami\\.codex\\generated_images\\01a15daf-74e7-7f32-b7fe-291b8ece622c\\exec-d5ec7407-a59a-4ce5-b489-4d3379f03796.png"
+  },
+  "raspberries": {
+    "prompt": "Use case: product-mockup. Asset type: transparent photographic cake-topping sprite for a side-view cake builder. Subject: Two ripe red raspberries resting on their sides, loose low horizontal cluster, fine drupelet detail, one lying with hollow opening partly visible. Composition: isolated ingredient only centered with generous transparent margin, very low side view, camera just 12 degrees above a horizontal surface, ingredients resting flat on that invisible surface with a level baseline. Soft diffuse studio light from upper left. Photorealistic macro food photography, crisp recognizable shapes at small size. Genuine transparent background, no plate, no cake, no table, no text, no labels, no watermark, no cast shadow outside ingredient silhouettes. Wide horizontal composition.",
+    "method": "built-in image_gen",
+    "file": "C:\\Users\\spami\\.codex\\generated_images\\01a15daf-74e7-7f32-b7fe-291b8ece622c\\exec-959bddbd-87b3-432c-881c-c727cb0e4c9d.png"
+  },
+  "chocolateCurls": {
+    "prompt": "Use case: product-mockup. Asset type: transparent photographic cake-topping sprite for a side-view cake builder. Subject: Three delicate dark chocolate curls lying horizontally, thin ribbons loosely rolled into low short curls, real cocoa texture, no tall spirals. Composition: isolated ingredient only centered with generous transparent margin, very low side view, camera just 12 degrees above a horizontal surface, ingredients resting flat on that invisible surface with a level baseline. Soft diffuse studio light from upper left. Photorealistic macro food photography, crisp recognizable shapes at small size. Genuine transparent background, no plate, no cake, no table, no text, no labels, no watermark, no cast shadow outside ingredient silhouettes. Wide horizontal composition.",
+    "method": "built-in image_gen",
+    "file": "C:\\Users\\spami\\.codex\\generated_images\\01a15daf-74e7-7f32-b7fe-291b8ece622c\\exec-0f0e8cf4-b68d-42e7-8fb4-c78f61e637e9.png"
+  },
+  "rainbowSprinkles": {
+    "prompt": "Use case: product-mockup. Asset type: transparent photographic cake-topping sprite for a side-view cake builder. Subject: A small low loose scattering of 25 short rainbow sugar sprinkles lying flat, red yellow pink blue green white rods, sparse natural overlap, horizontal oval grouping. Composition: isolated ingredient only centered with generous transparent margin, very low side view, camera just 12 degrees above a horizontal surface, ingredients resting flat on that invisible surface with a level baseline. Soft diffuse studio light from upper left. Photorealistic macro food photography, crisp recognizable shapes at small size. Genuine transparent background, no plate, no cake, no table, no text, no labels, no watermark, no cast shadow outside ingredient silhouettes. Wide horizontal composition.",
+    "method": "built-in image_gen",
+    "file": "C:\\Users\\spami\\.codex\\generated_images\\01a15daf-74e7-7f32-b7fe-291b8ece622c\\exec-f352f41f-2bb0-4dc7-a951-122729c71417.png"
+  }
+}

@@ -4,31 +4,34 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f1ee" />
-    <title>Bougie Cakeria</title>
+    <title>Bougie Cakes</title>
+    <meta name="description" content="Explore the cake studio, browse flavors, and build a cake request for your celebration." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Dancing+Script:wght@500;600&family=DM+Sans:wght@400;500&family=Playwrite+IT+Moderna:wght@200..400&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playwrite+IT+Moderna:wght@200..400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="scene-mode.css" />
   </head>
-  <body>
+  <body data-mode="public">
     <main class="home-screen">
-      <!-- Edit this page copy directly; IDs are used only by the small interactive features. -->
-      <div class="top-garnish" aria-hidden="true"><img src="assets/images/backgrounds/sliced-strawberry-rosette-transparent.png" alt=""></div>
-      <div class="pore-layer" aria-hidden="true"></div>
+      <!-- Shared public wording is managed in the studio's Website info screen. -->
+      <div class="top-garnish" aria-hidden="true"><div class="static-toppers"><img src="assets/images/toppers/sliced-strawberry-v1.webp" alt=""><img src="assets/images/toppers/sliced-rosette-v1.webp" alt=""></div></div>
       <div class="frosting-band frosting-band-one" aria-hidden="true"></div>
       <div class="frosting-band frosting-band-two" aria-hidden="true"></div>
       <section class="hero" aria-label="Cake studio home">
         <div class="hero-title">
-          <p id="site-tagline" class="eyebrow">Cakes made to celebrate</p>
-          <h1 id="site-name">Bougie Cakes</h1>
+          <p id="site-tagline" class="eyebrow" data-site-section="tagline" data-site-content="tagline">Cakes made to celebrate</p>
+          <h1 id="site-name" data-site-content="businessName">Bougie Cakes</h1>
         </div>
         <div class="hero-description">
-          <p id="site-intro" class="intro">A considered little home for beautiful, custom cakes.</p>
+          <p id="site-intro" class="intro" data-site-section="intro" data-site-content="intro">A considered little home for beautiful, custom cakes.</p>
+          <a class="home-request-button" href="/order.html" data-site-content="requestButtonLabel">Start a cake request</a>
         </div>
       </section>
       <footer class="site-footer">
-        <p id="business-location">Bougie Cakes · OKC</p>
-        <a id="business-email" href="mailto:hello@example.com">hello@example.com</a>
+        <p id="business-location" data-site-section="location" data-site-content="location">OKC</p>
+        <a id="business-email" data-site-link="email" href="mailto:" hidden></a>
+        <a id="business-phone" data-site-link="phone" href="tel:" hidden></a>
       </footer>
     </main>
 
@@ -52,8 +55,18 @@
     <nav class="editor" aria-label="Site appearance controls">
       <div class="editor-options" aria-live="polite"></div>
       <button class="editor-bauble" type="button" aria-expanded="false" aria-label="Open appearance settings">✦</button>
-      <section class="editor-panel" aria-live="polite"></section>
+      <section id="editor-panel" class="editor-panel" aria-live="polite"></section>
     </nav>
+    <button id="editor-mode-toggle" type="button" aria-label="Switch to phone editor">Phone editor</button>
+    <aside id="desktop-editor" class="desktop-editor" aria-label="Desktop appearance editor" inert>
+      <div class="desktop-editor-head"><strong>Site editor</strong><span>Live preview</span></div>
+      <div class="desktop-tabs" role="tablist" aria-label="Editor sections">
+        <button id="desktop-tab-site" type="button" role="tab" aria-selected="true" aria-controls="editor-panel" data-tab="site">Site</button>
+        <button id="desktop-tab-cake" type="button" role="tab" aria-selected="false" aria-controls="editor-panel" data-tab="cake" tabindex="-1">Cake</button>
+        <button id="desktop-tab-history" type="button" role="tab" aria-selected="false" aria-controls="editor-panel" data-tab="history" tabindex="-1">History</button>
+      </div>
+      <div id="desktop-editor-content"></div>
+    </aside>
     <nav id="text-toolbar" class="text-toolbar" aria-label="Text editing controls" hidden>
       <button type="button" data-text-action="align-left" aria-label="Align left">☰</button>
       <button type="button" data-text-action="align-center" aria-label="Align center">≡</button>
@@ -63,8 +76,17 @@
       <button type="button" data-text-action="weight" aria-label="Toggle bold">B</button>
       <button type="button" data-text-action="done">Done</button>
     </nav>
+    <span id="copy-edit-instruction" class="visually-hidden">Press F2 to edit this text. While editing, press Escape or select Done to finish.</span>
 
+    <script src="cake-toppings.js"></script>
+    <script src="cake-presets.js"></script>
+    <script src="cake-contact.js"></script>
+    <script src="cake-garnish.js"></script>
+    <script src="cake-material-catalog.js"></script>
+    <script src="cake-materials.js"></script>
     <script src="script.js"></script>
+    <script src="order-options.js"></script>
+    <script src="scene.js"></script>
     <script src="navigation.js"></script>
   </body>
 </html>

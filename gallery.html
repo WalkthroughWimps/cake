@@ -1,1 +1,36 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Gallery</title><link rel="stylesheet" href="pages.css"></head><body data-page="gallery"><main class="page-shell"><div class="page-frosting one"></div><div class="page-frosting two"></div><section class="page-content"><h1>Gallery</h1><div class="gallery-grid"><img src="assets/images/cakes/cake-01.jpg" alt="Cake detail"><img src="assets/images/cakes/cake-02.jpg" alt="Cake detail"><img src="assets/images/cakes/cake-03.jpg" alt="Cake detail"><img src="assets/images/cakes/cake-04.jpg" alt="Cake detail"><img src="assets/images/cakes/cake-05.jpg" alt="Cake detail"></div></section><a class="page-logo" href="index.html">Bougie<br>Cakes</a></main><script src="navigation.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="A few glimpses of cakes and flavors from Bougie Cakes.">
+  <meta name="theme-color" content="#f8f1ee">
+  <title>Gallery · Bougie Cakes</title>
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="gallery">
+  <main class="page-shell">
+    <div class="page-frosting one" aria-hidden="true"></div><div class="page-frosting two" aria-hidden="true"></div>
+    <section class="page-content" aria-labelledby="page-heading">
+      <p class="eyebrow">A few sweet details</p>
+      <h1 id="page-heading" data-site-content="galleryHeading">Gallery</h1>
+      <p class="page-intro" data-site-section="galleryText" data-site-content="galleryText">A small collection of cake and flavor inspiration.</p>
+      <div class="gallery-grid" aria-label="Cake inspiration photographs">
+        <figure><img src="assets/images/cakes/cake-01-960.webp" srcset="assets/images/cakes/cake-01-480.webp 480w, assets/images/cakes/cake-01-960.webp 960w" sizes="(max-width: 700px) 82vw, 520px" width="960" height="1280" alt="Packaged white frosted loaf cake with red cake crumbs and chocolate chips." loading="eager" fetchpriority="high"></figure>
+        <figure><img src="assets/images/cakes/cake-02-960.webp" srcset="assets/images/cakes/cake-02-480.webp 480w, assets/images/cakes/cake-02-960.webp 960w" sizes="(max-width: 700px) 40vw, 250px" width="960" height="1280" alt="Packaged frosted loaf cake topped with cake crumbs." loading="lazy"></figure>
+        <figure><img src="assets/images/cakes/cake-03-960.webp" srcset="assets/images/cakes/cake-03-480.webp 480w, assets/images/cakes/cake-03-960.webp 960w" sizes="(max-width: 700px) 40vw, 250px" width="960" height="1280" alt="Plain glazed loaf cake in a clear bakery container." loading="lazy"></figure>
+        <figure><img src="assets/images/cakes/cake-04-960.webp" srcset="assets/images/cakes/cake-04-480.webp 480w, assets/images/cakes/cake-04-960.webp 960w" sizes="(max-width: 700px) 40vw, 250px" width="960" height="1280" alt="Chocolate frosted loaf cake with chocolate and nut pieces." loading="lazy"></figure>
+        <figure><img src="assets/images/cakes/cake-05-960.webp" srcset="assets/images/cakes/cake-05-480.webp 480w, assets/images/cakes/cake-05-960.webp 960w" sizes="(max-width: 700px) 40vw, 250px" width="960" height="1280" alt="White frosted loaf cake topped with pink and golden crumbs." loading="lazy"></figure>
+      </div>
+      <section class="info-grid">
+        <div class="info-card" data-site-section="serviceArea" hidden><h2>Where we bake</h2><p data-site-content="serviceArea"></p></div>
+        <div class="info-card" data-site-section="leadTime" hidden><h2>Planning ahead</h2><p data-site-content="leadTime"></p></div>
+      </section>
+      <div class="page-actions"><a class="button" href="order.html"><span data-site-content="requestButtonLabel">Start a cake request</span><span aria-hidden="true">↗</span></a></div>
+    </section>
+    <a class="page-logo" href="index.html" aria-label="Bougie Cakes home"><span data-site-content="businessName">Bougie Cakes</span></a>
+  </main>
+  <script src="navigation.js"></script>
+  <script src="page-carousel.js"></script>
+</body>
+</html>
